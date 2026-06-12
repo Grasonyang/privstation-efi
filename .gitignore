@@ -1,0 +1,38 @@
+# Build artifacts
+out/
+dist/
+build/
+*.efi
+*.img
+*.cpio
+*.cpio.gz
+*.initrd
+
+# Runtime/generated state
+*.bak
+*.bak.*
+*.log
+*.tmp
+tmp/
+
+# Sensitive key material
+*.key
+*.pem
+*.p12
+*.pfx
+*.auth
+*.priv
+secrets/
+private/
+
+# LUKS/TPM sensitive backups
+*luks*header*backup*
+*luks-header*
+
+# Editor and OS noise
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
